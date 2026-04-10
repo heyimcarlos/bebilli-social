@@ -34,9 +34,9 @@ pnpm dev                  # Start all apps in dev mode
 
 ### Running Individual Tests/Apps
 ```bash
-pnpm -F @acme/nextjs dev    # Run Next.js only
-pnpm -F @acme/expo dev      # Run Expo only
-pnpm -F @acme/tanstack-start dev  # Run Tanstack Start only
+pnpm -F @bebilli-social/nextjs dev    # Run Next.js only
+pnpm -F @bebilli-social/expo dev      # Run Expo only
+pnpm -F @bebilli-social/tanstack-start dev  # Run Tanstack Start only
 ```
 
 ## Architecture

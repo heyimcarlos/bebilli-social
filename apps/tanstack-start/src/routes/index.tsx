@@ -7,19 +7,19 @@ import {
 } from "@tanstack/react-query";
 import { createFileRoute } from "@tanstack/react-router";
 
-import type { RouterOutputs } from "@acme/api";
-import { CreatePostSchema } from "@acme/db/schema";
-import { cn } from "@acme/ui";
-import { Button } from "@acme/ui/button";
+import type { RouterOutputs } from "@bebilli-social/api";
+import { CreatePostSchema } from "@bebilli-social/db/schema";
+import { cn } from "@bebilli-social/ui";
+import { Button } from "@bebilli-social/ui/button";
 import {
   Field,
   FieldContent,
   FieldError,
   FieldGroup,
   FieldLabel,
-} from "@acme/ui/field";
-import { Input } from "@acme/ui/input";
-import { toast } from "@acme/ui/toast";
+} from "@bebilli-social/ui/field";
+import { Input } from "@bebilli-social/ui/input";
+import { toast } from "@bebilli-social/ui/toast";
 
 import { AuthShowcase } from "~/component/auth-showcase";
 import { useTRPC } from "~/lib/trpc";
